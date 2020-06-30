@@ -17,7 +17,7 @@ The three major points we have to understand in order to be capable of implement
 
 In order to understand a little bit more what we have to do, I'm going to expose the Hubspot case. This is useful because of two reasons: is our biggest tool in a daily basis and it has the two principal issues that we will encounter: 
 
-1. _Hubspot Cookies_: right now, Hubspot is applying the Lax configuration to their own cookies: https://community.hubspot.com/t5/APIs-Integrations/Hubspot-Tracking-Code/td-p/295627 This means that Hubspot tracking code is going to be working as same as always, and we will be able to collect the same information about the users as we used to. BUT, this is only true for all the information referring to Hubspot environment.
+1. _Hubspot Cookies_: right now, Hubspot is applying the Lax configuration to their own cookies: https://community.hubspot.com/t5/APIs-Integrations/Hubspot-Tracking-Code/td-p/295627 This means that Hubspot tracking code is going to be working as same as always, and we will be able to collect the same information about the users as we used to. BUT, this is only true for all the information referring to Hubspot environment, and we cannot do nothing more about this (Hubspot is the one who has to make this configuration change)
 2. _Non-Hubspot Cookies_: This means that all the third party configurations won't be collected (ads, social media, etc) unless we use the Hubspot tool for that purpose: https://knowledge.hubspot.com/reports/what-cookies-does-hubspot-set-in-a-visitor-s-browser (Ads tracking chapter)
 
 
